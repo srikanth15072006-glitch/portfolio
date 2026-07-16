@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Optimization Metadata -->
+  <title>S Srikanth | Portfolio | B.Tech CSE Student</title>
+  <meta name="description" content="Personal portfolio of S Srikanth, a passionate B.Tech Computer Science and Engineering student specialized in Java, Web Development, and Data Analytics.">
+  <meta name="keywords" content="S Srikanth, Srikanth portfolio, Kuppam Engineering College, Java Developer, Web Developer, Full Stack, Software Engineer, Data Analytics">
+  <meta name="author" content="S Srikanth">
+  
+  <!-- Open Graph / Social Media Preview -->
+  <meta property="og:title" content="S Srikanth | Personal Portfolio">
+  <meta property="og:description" content="Personal portfolio of S Srikanth, B.Tech CSE student at Kuppam Engineering College. Exploring Web Development and Data Analytics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srikanth15072006.github.io">
+
+  <!-- Icons & Fonts External CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">SRIKANTH S</div>
+  </div>
+
+  <!-- Custom Glowing Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-outline"></div>
+
+  <!-- Canvas Particle Background Layer -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Scroll Progress Indicator Container -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#home" class="logo">
+        SRIKANTH<span class="logo-dot"></span>
+      </a>
+
+      <!-- Hamburger menu (Mobile) -->
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Menu links -->
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Navbar Action (Theme Switcher) -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Top-level Scroll Progress Tracker -->
+    <div class="scroll-progress-container">
+      <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <!-- Content Column -->
+        <div class="hero-content reveal-left">
+          <div class="hero-greeting">
+            <span class="hero-greeting-line"></span> Welcome to my digital space
+          </div>
+          <h1 class="hero-title">Hi, I'm <span>S Srikanth</span></h1>
+          <div class="hero-subtitle">
+            I am a <span class="typing-text"></span><span class="typing-cursor"></span>
+          </div>
+          <p class="hero-description">
+            A B.Tech Computer Science and Engineering student at Kuppam Engineering College. Passionate about Java, Web Development, and Data Analytics.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Hire Me
+            </a>
+            <a href="#resume" class="btn btn-secondary">
+              <i class="fa-solid fa-download"></i> View Resume
+            </a>
+          </div>
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <div class="social-links">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="mailto:srikanthsrikanth1507@gmail.com" class="social-icon" aria-label="Send Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Orbiting Sphere & Profile Placeholder -->
+        <div class="hero-image-wrapper reveal-right">
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+          
+          <div class="floating-badge badge-1">
+            <i class="fa-solid fa-code"></i> Coding
+          </div>
+          <div class="floating-badge badge-2">
+            <i class="fa-solid fa-brain"></i> Machine Learning
+          </div>
+
+          <div class="profile-sphere">
+            <img src="assets/images/profile-placeholder.svg" alt="S Srikanth Developer Illustration" class="profile-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">My educational background and focus areas</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Summary card -->
+          <div class="about-summary reveal-left">
+            <div class="glass-card about-card">
+              <div class="about-avatar-wrapper">
+                <div class="about-avatar">
+                  <img src="assets/images/profile-placeholder.svg" alt="S Srikanth Profile" loading="lazy">
+                </div>
+                <div class="about-status-pulse" title="Active B.Tech Student ready for Opportunities"></div>
+              </div>
+              <h3>S Srikanth</h3>
+              <h4>B.Tech CSE Student</h4>
+              <p class="about-bio">
+                I am S Srikanth, a B.Tech Computer Science and Engineering student at Kuppam Engineering College. Passionate about Java, Web Development, and Data Analytics. I love engineering efficient algorithms, building responsive user interfaces, and mining data for actionable insights.
+              </p>
+              
+              <div class="about-quick-info">
+                <div class="info-item">
+                  <i class="fa-solid fa-university"></i>
+                  <span>Kuppam Engineering College</span>
+                </div>
+                <div class="info-item">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Kuppam, Andhra Pradesh, India</span>
+                </div>
+                <div class="info-item">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>srikanthsrikanth1507@gmail.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Timeline -->
+          <div class="about-timeline-container reveal-right">
+            <h3 class="timeline-title">
+              <i class="fa-solid fa-graduation-cap"></i> Educational Journey
+            </h3>
+            
+            <div class="timeline">
+              <!-- Item 1: College -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">2023 - Present</span>
+                  <h3>B.Tech - Computer Science and Engineering</h3>
+                  <h4>Kuppam Engineering College</h4>
+                  <p>Developing proficiency in algorithms, database design, object-oriented concepts, web architectures, and advanced computing fields including machine learning.</p>
+                </div>
+              </div>
+
+              <!-- Item 2: Secondary Education -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">2021 - 2023</span>
+                  <h3>Intermediate Education (Class 12)</h3>
+                  <h4>Board of Intermediate Education</h4>
+                  <p>Focused majorly on Mathematics, Physics, and Chemistry (MPC), building logical thinking capabilities necessary for software engineering.</p>
+                </div>
+              </div>
+
+              <!-- Item 3: School -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">2021</span>
+                  <h3>Secondary School Certificate (SSC)</h3>
+                  <h4>State Board Secondary Education</h4>
+                  <p>Completed basic academics with high achievements, laying a solid foundation in computer awareness and logical mathematics.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">Core Competencies</h2>
+          <p class="section-subtitle">My programming toolkit and developmental workflow capabilities</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming category -->
+          <div class="glass-card skills-category reveal-left">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-terminal"></i> Programming Languages
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-java"></i> Java</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-database"></i> SQL / MySQL</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="80%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Frameworks category -->
+          <div class="glass-card skills-category reveal-right">
+            <h3 class="skills-category-title">
+              <i class="fa-solid fa-toolbox"></i> Tools & Environments
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-github"></i> GitHub</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-laptop-code"></i> VS Code</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-server"></i> MySQL Workbench</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar" data-percent="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Real-world applications built during my academic course</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="glass-card project-card reveal-left">
+            <div class="project-image-container">
+              <img src="assets/images/banking-project.svg" alt="Banking System Banner" class="project-svg" loading="lazy">
+              <div class="project-badge-overlay">
+                <span class="project-badge">Java Full Stack</span>
+              </div>
+            </div>
+            
+            <div class="project-content">
+              <h3 class="project-title">Banking System</h3>
+              <p class="project-description">
+                Developed a complete functional banking simulation application featuring core modules for account creation, secure user authentication, fund deposits, withdrawals, real-time balance calculations, and history logs.
+              </p>
+              
+              <div class="project-tech">
+                <span class="tech-tag">Java SE</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">JDBC</span>
+                <span class="tech-tag">HTML5 & CSS3</span>
+              </div>
+              
+              <div class="project-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary" onclick="event.preventDefault(); alert('Demo running on local backend instance.')">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="glass-card project-card reveal-right">
+            <div class="project-image-container">
+              <img src="assets/images/face-grouping-project.svg" alt="Face Photo Grouping ML Banner" class="project-svg" loading="lazy">
+              <div class="project-badge-overlay">
+                <span class="project-badge">Machine Learning</span>
+              </div>
+            </div>
+            
+            <div class="project-content">
+              <h3 class="project-title">Automatic Face Photo Grouping</h3>
+              <p class="project-description">
+                Designed and built a Python application that groups photos automatically based on faces. The pipeline detects faces in photos, generates dimensional descriptors, clusters similarity embeddings, and moves images to sorted classification directories.
+              </p>
+              
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Scikit-Learn</span>
+                <span class="tech-tag">ML Clustering</span>
+              </div>
+              
+              <div class="project-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary" onclick="event.preventDefault(); alert('Requires locally configured dataset model.')">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Resume Section -->
+    <section id="resume" class="resume-section">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">Resume</h2>
+          <p class="section-subtitle">Review my credentials or download them in PDF format</p>
+        </div>
+
+        <div class="resume-container">
+          <div class="resume-actions-top reveal-hidden">
+            <!-- Simulated resume PDF download (in real setup, links to the actual file) -->
+            <a href="#" download="S_Srikanth_Resume.pdf" class="btn btn-primary" onclick="event.preventDefault(); alert('Connecting to Srikanth\'s CV document download pathway.')">
+              <i class="fa-solid fa-file-pdf"></i> Download Resume
+            </a>
+          </div>
+
+          <!-- Frosted Glass Interactive Resume Preview Sheet -->
+          <div class="resume-sheet-preview reveal-hidden">
+            <div class="resume-sheet-header">
+              <div class="resume-sheet-name">
+                <h2>S Srikanth</h2>
+                <p>Computer Science & Engineering Student</p>
+              </div>
+              <div class="resume-sheet-contact">
+                <span><i class="fa-solid fa-envelope"></i> srikanthsrikanth1507@gmail.com</span>
+                <span><i class="fa-solid fa-phone"></i> +91 0000000000</span>
+                <span><i class="fa-solid fa-location-dot"></i> Kuppam, Andhra Pradesh</span>
+              </div>
+            </div>
+
+            <div class="resume-sheet-grid">
+              <!-- Left Column: Education & Certifications -->
+              <div class="resume-sheet-col">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                
+                <div class="resume-sheet-item">
+                  <h4>B.Tech in Computer Science & Engineering</h4>
+                  <div class="resume-sheet-inst">Kuppam Engineering College | 2023 - Present</div>
+                  <div class="resume-sheet-desc">Major studies: Data Structures, OOPs, Database Management, Python, and Machine Learning concepts.</div>
+                </div>
+
+                <div class="resume-sheet-item">
+                  <h4>Intermediate Education (MPC)</h4>
+                  <div class="resume-sheet-inst">Board of Intermediate Education | 2021 - 2023</div>
+                  <div class="resume-sheet-desc">Advanced courses in Algebra, Calculus, Mechanics, and Physics.</div>
+                </div>
+
+                <h3 style="margin-top: 2rem;"><i class="fa-solid fa-award"></i> Highlights</h3>
+                <div class="resume-sheet-item">
+                  <h4>Project Implementation</h4>
+                  <div class="resume-sheet-desc">Implemented a functional desktop banking engine (Java) and an automatic photo separator model using image detection pipelines (Python & OpenCV).</div>
+                </div>
+              </div>
+
+              <!-- Right Column: Skills & Experience -->
+              <div class="resume-sheet-col">
+                <h3><i class="fa-solid fa-gears"></i> Core Skills</h3>
+                <div class="resume-sheet-item">
+                  <div class="resume-sheet-skills-list" style="margin-top: 0.5rem;">
+                    <span>Java Development</span>
+                    <span>SQL / MySQL Database</span>
+                    <span>HTML5 & CSS3 Styling</span>
+                    <span>Git Version Control</span>
+                    <span>GitHub Collab</span>
+                    <span>VS Code Tools</span>
+                    <span>Data Analytics</span>
+                    <span>Machine Learning</span>
+                  </div>
+                </div>
+
+                <h3 style="margin-top: 2.5rem;"><i class="fa-solid fa-circle-info"></i> Projects Summary</h3>
+                
+                <div class="resume-sheet-item">
+                  <h4>Banking App Integration</h4>
+                  <div class="resume-sheet-desc">Built transactional pathways with full Java/JDBC database connectivity.</div>
+                </div>
+
+                <div class="resume-sheet-item">
+                  <h4>ML Photo Sorting Pipeline</h4>
+                  <div class="resume-sheet-desc">Built using Scikit-Learn face features clustering and directory filing automations.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications Section -->
+    <section id="certifications">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Official training completions and specialized credentials</p>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert 1 -->
+          <div class="glass-card cert-card reveal-left">
+            <div class="cert-icon-box">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-issuer">MongoDB University</span>
+              <h3 class="cert-title">Identifying Database Workloads</h3>
+              <p class="cert-desc">
+                Completed training on database performance metrics, query optimizations, diagnostic tools, and sizing criteria of workloads inside MongoDB database clusters.
+              </p>
+              <a href="https://learn.mongodb.com" target="_blank" rel="noopener noreferrer" class="cert-link">
+                View Certificate <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="glass-card cert-card reveal-right">
+            <div class="cert-icon-box">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-issuer">MongoDB University</span>
+              <h3 class="cert-title">Aggregations in Python</h3>
+              <p class="cert-desc">
+                Learned advanced aggregation design patterns using the PyMongo library. Mastered multi-stage data transformations, pipeline projections, and query logic in Python.
+              </p>
+              <a href="https://learn.mongodb.com" target="_blank" rel="noopener noreferrer" class="cert-link">
+                View Certificate <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal-hidden">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Reach out for academic associations, internships, or general projects</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact information details -->
+          <div class="contact-info-col reveal-left">
+            <!-- Email Info Card -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon-box">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <a href="mailto:srikanthsrikanth1507@gmail.com">srikanthsrikanth1507@gmail.com</a>
+              </div>
+            </div>
+
+            <!-- LinkedIn Info Card -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon-box">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-details">
+                <h4>LinkedIn</h4>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/srikanth-s</a>
+              </div>
+            </div>
+
+            <!-- GitHub Info Card -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon-box">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-details">
+                <h4>GitHub</h4>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/srikanth15072006</a>
+              </div>
+            </div>
+
+            <!-- Phone Info Card -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon-box">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Phone</h4>
+                <p>+91 00000 00000</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="glass-card contact-form-card reveal-right">
+            <form id="portfolio-contact-form" class="contact-form" novalidate>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <input type="text" id="form-name" class="form-input" placeholder=" " required>
+                  <label for="form-name" class="form-label">Your Name</label>
+                </div>
+                <div class="form-group">
+                  <input type="email" id="form-email" class="form-input" placeholder=" " required>
+                  <label for="form-email" class="form-label">Your Email</label>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <input type="text" id="form-subject" class="form-input" placeholder=" " required>
+                <label for="form-subject" class="form-label">Subject</label>
+              </div>
+
+              <div class="form-group">
+                <textarea id="form-message" class="form-input" placeholder=" " required></textarea>
+                <label for="form-message" class="form-label">Your Message</label>
+              </div>
+
+              <div class="form-submit-wrapper">
+                <button type="submit" class="btn btn-primary">
+                  <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo footer-logo">
+        SRIKANTH<span class="logo-dot"></span>
+      </a>
+      
+      <div class="footer-socials">
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:srikanthsrikanth1507@gmail.com" class="social-icon" aria-label="Send Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 S Srikanth. All Rights Reserved. Built with HTML5, CSS3, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Toast Notifications Layer -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Back to Top Trigger Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Custom Application Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
